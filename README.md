@@ -3,7 +3,7 @@
 Сборка для Minecraft **1.21.1** на **NeoForge 21.1.268**.
 
 - **Create** и около 30 дополнений: электричество, поезда, нефть (TFMG), летающие корабли (Aeronautics), пушки (Big Cannons), декор
-- **Tectonic**: новый рельеф, высота мира до 400 блоков
+- **Tectonic** (только на сервере): новый рельеф, высота мира до 400 блоков
 - **Distant Horizons**: дальняя прорисовка
 - **Rechiseled**: резьба по блокам
 - Оптимизация: Sodium, ImmediatelyFast, Entity Culling, ModernFix, FerriteCore и др.
@@ -28,7 +28,7 @@ NeoForge и моды установятся сами.
    - **Архив:** скачайте `Create-Tectonic-1.21.1-client-mods.zip` из [Releases](../../releases) и распакуйте его в `%appdata%\.minecraft`, чтобы `.jar` оказались в папке `mods`.
 3. В настройках TLauncher выделите **6–8 ГБ** памяти и запускайте версию `neoforge-21.1.268`.
 
-Если моды ставятся в другую папку, запустите скрипт с параметром: `install-mods.bat -McDir "D:\Games\.minecraft"`.
+Если в TLauncher у версии своя папка (например `F:\Minecraft maps\versions\serv`), моды нужно класть в её `mods`, а скрипт запускать с этой папкой: `install-mods.bat -McDir "F:\Minecraft maps\versions\serv"`.
 
 **Важно:** не добавляйте другие моды, набор модов должен совпадать с серверным.
 

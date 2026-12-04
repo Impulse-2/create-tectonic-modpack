@@ -1,6 +1,8 @@
-# Список модов (66)
+# Список модов клиента (65)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Все моды скачаны с Modrinth.
+
+Tectonic стоит только на сервере: мир генерирует сервер.
 
 | Мод | Версия | Лицензия |
 |---|---|---|
@@ -67,6 +69,5 @@ Minecraft 1.21.1, NeoForge 21.1.268. Все моды скачаны с Modrinth.
 | [Steam 'n' Rails Neoforge](https://modrinth.com/mod/create-steam-n-rails-1.21.1) | 0.2.1+neoforge-mc1.21.1 | LGPL-3.0-or-later |
 | [SuperMartijn642's Config Lib](https://modrinth.com/mod/supermartijn642s-config-lib) | 1.1.8-neoforge-mc1.21 | All-Rights-Reserved |
 | [SuperMartijn642's Core Lib](https://modrinth.com/mod/supermartijn642s-core-lib) | 1.1.26b-neoforge-mc1.21 | All-Rights-Reserved |
-| [Tectonic](https://modrinth.com/mod/tectonic) | 3.0.28-neoforge-21.1 | MIT |
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | neoforge-1.21.1-26.6.0 | All-Rights-Reserved |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | neoforge-1.21.1-1.47.0 | All-Rights-Reserved |
