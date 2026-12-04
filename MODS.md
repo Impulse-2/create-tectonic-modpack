@@ -1,0 +1,72 @@
+# Список модов (66)
+
+Minecraft 1.21.1, NeoForge 21.1.268. Все моды скачаны с Modrinth.
+
+| Мод | Версия | Лицензия |
+|---|---|---|
+| [Architectury API](https://modrinth.com/mod/architectury-api) | 13.0.12+neoforge | LGPL-3.0-only |
+| [BadOptimizations](https://modrinth.com/mod/badoptimizations) | 3.0.1 | ISC |
+| [Chunky](https://modrinth.com/mod/chunky) | 1.4.23 | GPL-3.0-only |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 15.0.140+neoforge | LGPL-3.0-only |
+| [Create](https://modrinth.com/mod/create) | 6.0.10+mc1.21.1 | Create-Mod-License |
+| [Create Aeronautics](https://modrinth.com/mod/create-aeronautics) | 1.3.3+mc1.21.1 | Simulated-Project-License |
+| [Create Big Cannons](https://modrinth.com/mod/create-big-cannons) | 5.11.7 | Create-Big-Cannons-License |
+| [Create Crafts & Additions](https://modrinth.com/mod/createaddition) | neoforge-1.21.1-1.7.2 | MIT |
+| [Create Deco](https://modrinth.com/mod/create-deco) | 2.1.3 | MIT |
+| [Create Goggles](https://modrinth.com/mod/create-goggles) | 6.1.1 | MIT |
+| [Create Jetpack](https://modrinth.com/mod/create-jetpack) | 5.2.1 | Custom |
+| [Create Ore Excavation](https://modrinth.com/mod/create-ore-excavation) | 1.21.1-1.6.8 | MIT |
+| [Create Railways Navigator](https://modrinth.com/mod/create-railways-navigator) | 0.10.1-beta+1.21.1-neoforge | LGPL-3.0-or-later |
+| [Create Slice & Dice](https://modrinth.com/mod/slice-and-dice) | 4.3.4 | Custom |
+| [Create Stuff 'N Additions](https://modrinth.com/mod/create-stuff-additions) | 2.1.5.a | All-Rights-Reserved |
+| [Create: Bells & Whistles](https://modrinth.com/mod/bellsandwhistles) | v0.4.7-1.21.1 | GPL-3.0-or-later |
+| [Create: Central Kitchen](https://modrinth.com/mod/create-central-kitchen) | 2.6.2b | LGPL-3.0-or-later |
+| [Create: Connected](https://modrinth.com/mod/create-connected) | 1.3.4-mc1.21.1 | AGPL-3.0-or-later |
+| [Create: Copycats+](https://modrinth.com/mod/copycats) | 3.0.11+mc.1.21.1-neoforge | All-Rights-Reserved |
+| [Create: Design n' Decor](https://modrinth.com/mod/create-design-n-decor) | 2.2b | MIT-Code-AND-ARR-Art |
+| [Create: Diesel Generators](https://modrinth.com/mod/create-diesel-generators) | 1.21.1-1.3.16 | MIT |
+| [Create: Dragons Plus](https://modrinth.com/mod/create-dragons-plus) | 1.11.9 | LGPL-3.0-or-later |
+| [Create: Enchantment Industry](https://modrinth.com/mod/create-enchantment-industry) | 2.4.2 | LGPL-3.0-or-later |
+| [Create: Framed](https://modrinth.com/mod/create-framed) | 1.8.2+1.21.1 | MIT |
+| [Create: Hypertubes](https://modrinth.com/mod/hypertube) | 0.6.1 | Apache-2.0 |
+| [Create: Interiors](https://modrinth.com/mod/interiors) | 0.6.1 | GPL-3.0-or-later |
+| [Create: LazyTick](https://modrinth.com/mod/createlazytick) | 1.21.1-2.7.35-6.0.10 | GPL-3.0-or-later |
+| [Create: New Age](https://modrinth.com/mod/create-new-age) | 1.2.0+mc1.21.1 | BSD-3-Clause |
+| [Create: Numismatics](https://modrinth.com/mod/numismatics) | 1.1.0+neoforge-mc1.21.1 | LGPL-3.0-only |
+| [Create: Power Loader](https://modrinth.com/mod/create-power-loader) | 2.0.5-mc1.21.1 | MIT |
+| [Create: Radars](https://modrinth.com/mod/create-radars) | 5.1.3-1.21.1 | Arsenalists-of-Create-Source-Available-License |
+| [Create: The Factory Must Grow](https://modrinth.com/mod/create-tfmg) | 1.2.0 | MIT-NON-AI-License |
+| [Create: Trading floor](https://modrinth.com/mod/create-trading-floor) | 3.0.16 | MIT |
+| [CreateBetterFps](https://modrinth.com/mod/createbetterfps) | 1.1.5 | MIT |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | 3.4.0-1.21.1 | LGPL-3.0-only |
+| [DragonLib](https://modrinth.com/mod/dragonlib) | 3.0.29+1.21.1-neoforge | GPL-3.0-or-later |
+| [EMI](https://modrinth.com/mod/emi) | 1.1.24+1.21.1+neoforge | MIT |
+| [Entity Culling](https://modrinth.com/mod/entityculling) | 1.12.2 | tr7zw-Protective-License |
+| [Farmer's Delight](https://modrinth.com/mod/farmers-delight) | 1.21.1-1.3.4 | MIT |
+| [FerriteCore](https://modrinth.com/mod/ferrite-core) | 7.0.3-neoforge | MIT |
+| [FramedBlocks](https://modrinth.com/mod/framedblocks) | 10.6.3 | LGPL-3.0-only |
+| [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | 1.3.17-neoforge-mc1.21.1 | All-Rights-Reserved |
+| [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | 1.6.15+1.21.1-neoforge | LGPL-3.0-or-later |
+| [Iris & Oculus Flywheel Compat](https://modrinth.com/mod/iris-flw-compat) | 1.21.1+2.4.0-release | CC0-1.0 |
+| [Iris Shaders](https://modrinth.com/mod/iris) | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only |
+| [Jade 🔍](https://modrinth.com/mod/jade) | 15.10.6+neoforge | CC-BY-NC-SA-4.0 |
+| [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) | 5.13.0 | LGPL-2.1-only |
+| [Krypton Reno](https://modrinth.com/mod/krypton-fnp) | 0.2.28.1-1.21.1 | LGPL-3.0-only |
+| [Lithium](https://modrinth.com/mod/lithium) | mc1.21.1-0.15.4-neoforge | LGPL-3.0-only |
+| [ModernFix](https://modrinth.com/mod/modernfix) | 5.28.0+mc1.21.1 | LGPL-3.0-only |
+| [More Culling](https://modrinth.com/mod/moreculling) | 1.0.11 | GPL-3.0-only |
+| [Rechiseled](https://modrinth.com/mod/rechiseled) | 1.2.6-neoforge-mc1.21 | All-Rights-Reserved |
+| [Rechiseled: Create](https://modrinth.com/mod/rechiseled-create) | 1.1.1-neoforge-mc1.21 | All-Rights-Reserved |
+| [Ritchie's Projectile Library](https://modrinth.com/mod/rpl) | 2.1.2 | MIT |
+| [Sable](https://modrinth.com/mod/sable) | 2.0.6+mc1.21.1 | PolyForm-Shield-License-1.0.0 |
+| [Simple Backups](https://modrinth.com/mod/simple-backups) | 1.21-4.0.21 | Apache-2.0 |
+| [Sodium](https://modrinth.com/mod/sodium) | mc1.21.1-0.8.13-neoforge | Polyform-Shield-1.0.0 |
+| [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | 1.21.1-3.26.23.2263 | All-Rights-Reserved |
+| [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | 1.21.1-1.5.44.2506 | All-Rights-Reserved |
+| [spark](https://modrinth.com/mod/spark) | 1.10.124-neoforge | GPL-3.0-only |
+| [Steam 'n' Rails Neoforge](https://modrinth.com/mod/create-steam-n-rails-1.21.1) | 0.2.1+neoforge-mc1.21.1 | LGPL-3.0-or-later |
+| [SuperMartijn642's Config Lib](https://modrinth.com/mod/supermartijn642s-config-lib) | 1.1.8-neoforge-mc1.21 | All-Rights-Reserved |
+| [SuperMartijn642's Core Lib](https://modrinth.com/mod/supermartijn642s-core-lib) | 1.1.26b-neoforge-mc1.21 | All-Rights-Reserved |
+| [Tectonic](https://modrinth.com/mod/tectonic) | 3.0.28-neoforge-21.1 | MIT |
+| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | neoforge-1.21.1-26.6.0 | All-Rights-Reserved |
+| [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | neoforge-1.21.1-1.47.0 | All-Rights-Reserved |
