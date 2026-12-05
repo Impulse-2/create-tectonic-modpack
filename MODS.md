@@ -1,4 +1,4 @@
-# Список модов клиента (65)
+# Список модов клиента (66)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Все моды скачаны с Modrinth.
 
@@ -48,6 +48,7 @@ Tectonic стоит только на сервере: мир генерируе�
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | 7.0.3-neoforge | MIT |
 | [FramedBlocks](https://modrinth.com/mod/framedblocks) | 10.6.3 | LGPL-3.0-only |
 | [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | 1.3.17-neoforge-mc1.21.1 | All-Rights-Reserved |
+| [GlitchCore](https://modrinth.com/mod/glitchcore) | 2.1.0.2 | All-Rights-Reserved |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | 1.6.15+1.21.1-neoforge | LGPL-3.0-or-later |
 | [Iris & Oculus Flywheel Compat](https://modrinth.com/mod/iris-flw-compat) | 1.21.1+2.4.0-release | CC0-1.0 |
 | [Iris Shaders](https://modrinth.com/mod/iris) | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only |
@@ -61,6 +62,7 @@ Tectonic стоит только на сервере: мир генерируе�
 | [Rechiseled: Create](https://modrinth.com/mod/rechiseled-create) | 1.1.1-neoforge-mc1.21 | All-Rights-Reserved |
 | [Ritchie's Projectile Library](https://modrinth.com/mod/rpl) | 2.1.2 | MIT |
 | [Sable](https://modrinth.com/mod/sable) | 2.0.6+mc1.21.1 | PolyForm-Shield-License-1.0.0 |
+| [Serene Seasons](https://modrinth.com/mod/serene-seasons) | 10.1.0.9 | All-Rights-Reserved |
 | [Simple Backups](https://modrinth.com/mod/simple-backups) | 1.21-4.0.21 | Apache-2.0 |
 | [Sodium](https://modrinth.com/mod/sodium) | mc1.21.1-0.8.13-neoforge | Polyform-Shield-1.0.0 |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | 1.21.1-3.26.23.2263 | All-Rights-Reserved |
@@ -69,5 +71,4 @@ Tectonic стоит только на сервере: мир генерируе�
 | [Steam 'n' Rails Neoforge](https://modrinth.com/mod/create-steam-n-rails-1.21.1) | 0.2.1+neoforge-mc1.21.1 | LGPL-3.0-or-later |
 | [SuperMartijn642's Config Lib](https://modrinth.com/mod/supermartijn642s-config-lib) | 1.1.8-neoforge-mc1.21 | All-Rights-Reserved |
 | [SuperMartijn642's Core Lib](https://modrinth.com/mod/supermartijn642s-core-lib) | 1.1.26b-neoforge-mc1.21 | All-Rights-Reserved |
-| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | neoforge-1.21.1-26.6.0 | All-Rights-Reserved |
-| [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | neoforge-1.21.1-1.47.0 | All-Rights-Reserved |
+| [Tough As Nails](https://modrinth.com/mod/tough-as-nails) | 10.1.0.13 | All-Rights-Reserved |

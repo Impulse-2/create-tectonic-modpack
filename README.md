@@ -6,6 +6,7 @@
 - **Tectonic** (только на сервере): новый рельеф, высота мира до 400 блоков
 - **Distant Horizons**: дальняя прорисовка
 - **Rechiseled**: резьба по блокам
+- **Serene Seasons** и **Tough As Nails**: смена сезонов, температура
 - Оптимизация: Sodium, ImmediatelyFast, Entity Culling, ModernFix, FerriteCore и др.
 
 Полный список в [MODS.md](MODS.md). Адрес сервера спрашивайте у админа.
