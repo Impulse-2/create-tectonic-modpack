@@ -328,5 +328,38 @@
   "name": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
   "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
   "sha512": "7a009ed163d03536fdfaee7b37cb1ec3073204dffcb06a683369aa88da8dbc3780b0ac69d466bb32a3ad9394c97b698d0fda676e1b4dd4edfc50ac5aa2283c32"
+ },
+ {
+  "name": "handson_delight-neoforge-1.21.1-1.9.1.jar",
+  "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/z5FSufgp/handson_delight-neoforge-1.21.1-1.9.1.jar",
+  "sha512": "4ca92fb5ca6bdb151c63eac9122b15ada6f4ed2d64cb4fd770f6f916c5d44b229efcbf56d865377487ae083518b99395ec0b8b7da14b7d522fd8bc768470c047"
+ },
+ {
+  "name": "handson_vanilla-neoforge-1.21.1-1.2.9.jar",
+  "url": "https://cdn.modrinth.com/data/vXV0SE04/versions/em0MnQSo/handson_vanilla-neoforge-1.21.1-1.2.9.jar",
+  "sha512": "849eb69f23ebf81e8715442905287793031c96273387a71221a25a8154cd478f10e2b099da0fe05659a9a304342092a722ed45cfda12abf6a8462c3e3c86d6ef"
+ },
+ {
+  "name": "diegesis-neoforge-1.21.1-1.0.0-beta.24.jar",
+  "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/5jH0ErP4/diegesis-neoforge-1.21.1-1.0.0-beta.24.jar",
+  "sha512": "8a3744a44209c53d10e18fa2136c3bc9516b5ae5fdbbd773816a52cf48ec928e333553e2e3c7939afdf32124bec2e8a426e84b6a9eb817266dfede5e1bf51159"
+ },
+ {
+  "name": "MakeUp-UltraFast-9.6b.zip",
+  "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+  "sha512": "a44b5d1fc74d62aae61b91c76ee84d2213547586b79119ab84926b78e30cafd01ed7ded3451f478fd1634f2e7026e839b828a4eb197ccf4408f599d23dc2dce4",
+  "dir": "shaderpacks"
+ },
+ {
+  "name": "ComplementaryReimagined_r5.10.1.zip",
+  "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+  "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
+  "dir": "shaderpacks"
+ },
+ {
+  "name": "photon_v1.4.zip",
+  "url": "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip",
+  "sha512": "2dec87084dccf91a72a06235ecbfb3627f066699b5f70583f06077cba61433aedbfa6af28eb68bf1cdc726149cc3d9a587517cfab59e6a24e9d6a40b6874d655",
+  "dir": "shaderpacks"
  }
 ]

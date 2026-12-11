@@ -1,4 +1,4 @@
-# Список модов клиента (66)
+# Список модов клиента (69) и шейдеров (3)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Все моды скачаны с Modrinth.
 
@@ -40,6 +40,7 @@ Tectonic стоит только на сервере: мир генерируе�
 | [Create: The Factory Must Grow](https://modrinth.com/mod/create-tfmg) | 1.2.0 | MIT-NON-AI-License |
 | [Create: Trading floor](https://modrinth.com/mod/create-trading-floor) | 3.0.16 | MIT |
 | [CreateBetterFps](https://modrinth.com/mod/createbetterfps) | 1.1.5 | MIT |
+| [Diegesis](https://modrinth.com/mod/diegesis-api) | 1.0.0-beta.24+1.21.1-neoforge | MIT |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | 3.4.0-1.21.1 | LGPL-3.0-only |
 | [DragonLib](https://modrinth.com/mod/dragonlib) | 3.0.29+1.21.1-neoforge | GPL-3.0-or-later |
 | [EMI](https://modrinth.com/mod/emi) | 1.1.24+1.21.1+neoforge | MIT |
@@ -49,6 +50,8 @@ Tectonic стоит только на сервере: мир генерируе�
 | [FramedBlocks](https://modrinth.com/mod/framedblocks) | 10.6.3 | LGPL-3.0-only |
 | [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | 1.3.17-neoforge-mc1.21.1 | All-Rights-Reserved |
 | [GlitchCore](https://modrinth.com/mod/glitchcore) | 2.1.0.2 | All-Rights-Reserved |
+| [Hands-On Delight](https://modrinth.com/mod/handson-delight) | 1.9.1+1.21.1-neoforge | MIT |
+| [Hands-On Vanilla](https://modrinth.com/mod/handson-vanilla) | 1.2.9+1.21.1-neoforge | MIT |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | 1.6.15+1.21.1-neoforge | LGPL-3.0-or-later |
 | [Iris & Oculus Flywheel Compat](https://modrinth.com/mod/iris-flw-compat) | 1.21.1+2.4.0-release | CC0-1.0 |
 | [Iris Shaders](https://modrinth.com/mod/iris) | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only |
@@ -72,3 +75,14 @@ Tectonic стоит только на сервере: мир генерируе�
 | [SuperMartijn642's Config Lib](https://modrinth.com/mod/supermartijn642s-config-lib) | 1.1.8-neoforge-mc1.21 | All-Rights-Reserved |
 | [SuperMartijn642's Core Lib](https://modrinth.com/mod/supermartijn642s-core-lib) | 1.1.26b-neoforge-mc1.21 | All-Rights-Reserved |
 | [Tough As Nails](https://modrinth.com/mod/tough-as-nails) | 10.1.0.13 | All-Rights-Reserved |
+
+## Шейдеры
+
+Лежат в папке `shaderpacks`, включаются в игре: «Настройки» → «Настройки графики» → «Пакеты шейдеров». Все три поддерживают Distant Horizons.
+
+| Шейдер | Для какого ПК | Версия | Автор | Лицензия |
+|---|---|---|---|---|
+| [MakeUp - Ultra Fast](https://modrinth.com/shader/makeup-ultra-fast-shaders) | слабый | 9.6b | XorDev | LGPL-3.0-or-later |
+| [Complementary Shaders - Reimagined](https://modrinth.com/shader/complementary-reimagined) | средний | r5.10.1 | EminGT | Complementary License |
+| [Photon Shaders](https://modrinth.com/shader/photon-shader) | мощный | v1.4 | SixthSurge | Photon Shaders License |
+
