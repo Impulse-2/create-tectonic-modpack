@@ -376,5 +376,30 @@
   "name": "mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
   "url": "https://cdn.modrinth.com/data/BOHUKqOz/versions/w3KJAJXs/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
   "sha512": "f8b6825dadd82355efdaf2a4c2a04259a7b7bba8a258c5f48f36987a3016d31061638e4b127770be686d60a2a34fcff4b9d2d0bf8351c246a4099b0eb8beb9dc"
+ },
+ {
+  "name": "youre-in-grave-danger-neoforge-2.0.13.jar",
+  "url": "https://cdn.modrinth.com/data/HnD1GX6e/versions/Axk4bfXT/youre-in-grave-danger-neoforge-2.0.13.jar",
+  "sha512": "562ea8d82184139e361db5f959ad5a993bbd76d34532248e0f89dd5ef7e2555f2a79e12d353fd389a7508bc34b6e1b654616c67e975ea7cb8a43f1e972284f61"
+ },
+ {
+  "name": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+  "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+  "sha512": "09b2e54c9b00a96ea9a781e74062209bc000651f3463a6a139e66f7400cb6ffa28d9c64c4e991f7cc89418adfbcfe4cf6d9c1d76f7efae5d1d84328a8405cb5d"
+ },
+ {
+  "name": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+  "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+  "sha512": "b9e59249f1fd2ad33c042561bdcebad74b3c1c82de86e4e11d0066e500c0c231ddf79487685367b47386370c8f7c763138ab5ba3f84d03e3b87667ecd2576dd1"
+ },
+ {
+  "name": "skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+  "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+  "sha512": "b214afd0fefb5253b1324e9f6668793fa296e5b44e35bf52645c1eb6db8f852fecc625e55780cd76e5b6cf998c848bce603b2c8dabb5c455d02a3fab81c2ddd9"
+ },
+ {
+  "name": "ipla-mc1.21.1-neoforge-6.5.1.jar",
+  "url": "https://cdn.modrinth.com/data/7dLiTaTa/versions/gHgq2Zox/ipla-mc1.21.1-neoforge-6.5.1.jar",
+  "sha512": "29a89ec08230916354776903c3a27a6713a94f39f979196487d7ab28ea1f1df101c874a7a45993a7db233bd62e822aff98492d4f4f045bd5d292e091bbd1d451"
  }
 ]

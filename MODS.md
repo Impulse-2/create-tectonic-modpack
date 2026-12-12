@@ -1,11 +1,12 @@
-# Список модов клиента (69) и шейдеров (3)
+# Список модов клиента (77) и шейдеров (3)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Все моды скачаны с Modrinth.
 
-Tectonic стоит только на сервере: мир генерирует сервер.
+Tectonic и SkinRestorer стоят только на сервере: мир генерирует сервер, скины выдаёт сервер.
 
 | Мод | Версия | Лицензия |
 |---|---|---|
+| [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | 1.12.0 | tr7zw Protective License |
 | [Architectury API](https://modrinth.com/mod/architectury-api) | 13.0.12+neoforge | LGPL-3.0-only |
 | [BadOptimizations](https://modrinth.com/mod/badoptimizations) | 3.0.1 | ISC |
 | [Chunky](https://modrinth.com/mod/chunky) | 1.4.23 | GPL-3.0-only |
@@ -44,6 +45,7 @@ Tectonic стоит только на сервере: мир генерируе�
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | 3.4.0-1.21.1 | LGPL-3.0-only |
 | [DragonLib](https://modrinth.com/mod/dragonlib) | 3.0.29+1.21.1-neoforge | GPL-3.0-or-later |
 | [EMI](https://modrinth.com/mod/emi) | 1.1.24+1.21.1+neoforge | MIT |
+| [Emotecraft](https://modrinth.com/mod/emotecraft) | 2.4.12+1.21.1-forge | GPL-3.0 |
 | [Entity Culling](https://modrinth.com/mod/entityculling) | 1.12.2 | tr7zw-Protective-License |
 | [Farmer's Delight](https://modrinth.com/mod/farmers-delight) | 1.21.1-1.3.4 | MIT |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | 7.0.3-neoforge | MIT |
@@ -53,6 +55,7 @@ Tectonic стоит только на сервере: мир генерируе�
 | [Hands-On Delight](https://modrinth.com/mod/handson-delight) | 1.9.1+1.21.1-neoforge | MIT |
 | [Hands-On Vanilla](https://modrinth.com/mod/handson-vanilla) | 1.2.9+1.21.1-neoforge | MIT |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | 1.6.15+1.21.1-neoforge | LGPL-3.0-or-later |
+| [IPLA (Item Placing)](https://modrinth.com/mod/ipla) | 6.5.1 | MIT |
 | [Iris & Oculus Flywheel Compat](https://modrinth.com/mod/iris-flw-compat) | 1.21.1+2.4.0-release | CC0-1.0 |
 | [Iris Shaders](https://modrinth.com/mod/iris) | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only |
 | [Jade 🔍](https://modrinth.com/mod/jade) | 15.10.6+neoforge | CC-BY-NC-SA-4.0 |
@@ -64,6 +67,7 @@ Tectonic стоит только на сервере: мир генерируе�
 | [MezzConfigGUI](https://modrinth.com/mod/mezzconfiggui) | mc1.21.1-0.7.1 | MIT |
 | [ModernFix](https://modrinth.com/mod/modernfix) | 5.28.0+mc1.21.1 | LGPL-3.0-only |
 | [More Culling](https://modrinth.com/mod/moreculling) | 1.0.11 | GPL-3.0-only |
+| [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) | 1.12.8 | tr7zw Protective License |
 | [Rechiseled](https://modrinth.com/mod/rechiseled) | 1.2.6-neoforge-mc1.21 | All-Rights-Reserved |
 | [Rechiseled: Create](https://modrinth.com/mod/rechiseled-create) | 1.1.1-neoforge-mc1.21 | All-Rights-Reserved |
 | [Ritchie's Projectile Library](https://modrinth.com/mod/rpl) | 2.1.2 | MIT |
@@ -78,6 +82,7 @@ Tectonic стоит только на сервере: мир генерируе�
 | [SuperMartijn642's Config Lib](https://modrinth.com/mod/supermartijn642s-config-lib) | 1.1.8-neoforge-mc1.21 | All-Rights-Reserved |
 | [SuperMartijn642's Core Lib](https://modrinth.com/mod/supermartijn642s-core-lib) | 1.1.26b-neoforge-mc1.21 | All-Rights-Reserved |
 | [Tough As Nails](https://modrinth.com/mod/tough-as-nails) | 10.1.0.13 | All-Rights-Reserved |
+| [You're in Grave Danger](https://modrinth.com/mod/yigd) | 2.0.13 | MIT |
 
 ## Шейдеры
 
