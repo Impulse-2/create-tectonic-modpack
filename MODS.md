@@ -56,9 +56,12 @@ Tectonic стоит только на сервере: мир генерируе�
 | [Iris & Oculus Flywheel Compat](https://modrinth.com/mod/iris-flw-compat) | 1.21.1+2.4.0-release | CC0-1.0 |
 | [Iris Shaders](https://modrinth.com/mod/iris) | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only |
 | [Jade 🔍](https://modrinth.com/mod/jade) | 15.10.6+neoforge | CC-BY-NC-SA-4.0 |
+| [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | 19.76.1.484 | MIT |
 | [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) | 5.13.0 | LGPL-2.1-only |
 | [Krypton Reno](https://modrinth.com/mod/krypton-fnp) | 0.2.28.1-1.21.1 | LGPL-3.0-only |
 | [Lithium](https://modrinth.com/mod/lithium) | mc1.21.1-0.15.4-neoforge | LGPL-3.0-only |
+| [MezzConfig](https://modrinth.com/mod/mezzconfig) | 0.7.3 | MIT |
+| [MezzConfigGUI](https://modrinth.com/mod/mezzconfiggui) | mc1.21.1-0.7.1 | MIT |
 | [ModernFix](https://modrinth.com/mod/modernfix) | 5.28.0+mc1.21.1 | LGPL-3.0-only |
 | [More Culling](https://modrinth.com/mod/moreculling) | 1.0.11 | GPL-3.0-only |
 | [Rechiseled](https://modrinth.com/mod/rechiseled) | 1.2.6-neoforge-mc1.21 | All-Rights-Reserved |

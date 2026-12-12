@@ -361,5 +361,20 @@
   "url": "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip",
   "sha512": "2dec87084dccf91a72a06235ecbfb3627f066699b5f70583f06077cba61433aedbfa6af28eb68bf1cdc726149cc3d9a587517cfab59e6a24e9d6a40b6874d655",
   "dir": "shaderpacks"
+ },
+ {
+  "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+  "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+  "sha512": "ba1534370217b888f4cec4381139029745ff99339fe8b0a787c10d9aa1544d178fa621766a26b01a4ea6503a249e1a3ae20275de5787aa107dff4ac007d9a9e8"
+ },
+ {
+  "name": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+  "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/20M07wi0/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+  "sha512": "e4d5d7a0ceb69b83afb55a461ef3178f4cbd2c7c067170a27815c185c20bf0b6c11af28a7f26a58d8d80b4a6ce394118a077d10305fb8bcbdfbd43617ed853e7"
+ },
+ {
+  "name": "mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
+  "url": "https://cdn.modrinth.com/data/BOHUKqOz/versions/w3KJAJXs/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
+  "sha512": "f8b6825dadd82355efdaf2a4c2a04259a7b7bba8a258c5f48f36987a3016d31061638e4b127770be686d60a2a34fcff4b9d2d0bf8351c246a4099b0eb8beb9dc"
  }
 ]
