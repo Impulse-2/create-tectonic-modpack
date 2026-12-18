@@ -5,6 +5,7 @@
 - **Create** и около 30 дополнений: электричество, поезда, нефть (TFMG), летающие корабли (Aeronautics), пушки (Big Cannons), декор
 - **Tectonic** (только на сервере): новый рельеф, высота мира до 400 блоков
 - **Distant Horizons**: дальняя прорисовка
+- **Separate Sable Render Distance**: машины и корабли Sable видны на дальности Distant Horizons (ползунок Sub-Level Render Distance в настройках видео)
 - **Rechiseled**: резьба по блокам
 - **Serene Seasons** и **Tough As Nails**: смена сезонов, температура и жажда
 - **Hands-On Delight** и **Hands-On Vanilla**: готовка Farmer's Delight, крафт и плавка руками прямо на блоках, без меню

@@ -1,4 +1,4 @@
-# Список модов клиента (84) и шейдеров (3)
+# Список модов клиента (85) и шейдеров (3)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Все моды скачаны с Modrinth, кроме Let it Walk!: его нет на Modrinth, файл взят с CurseForge и лежит в папке `extra` этого репозитория.
 
@@ -79,6 +79,7 @@ Tectonic и SkinRestorer стоят только на сервере: мир г�
 | [Rechiseled: Create](https://modrinth.com/mod/rechiseled-create) | 1.1.1-neoforge-mc1.21 | All-Rights-Reserved |
 | [Ritchie's Projectile Library](https://modrinth.com/mod/rpl) | 2.1.2 | MIT |
 | [Sable](https://modrinth.com/mod/sable) | 2.0.6+mc1.21.1 | PolyForm-Shield-License-1.0.0 |
+| [Separate Sable Render Distance](https://modrinth.com/mod/ssrd) | 2.1.1 | All-Rights-Reserved |
 | [Serene Seasons](https://modrinth.com/mod/serene-seasons) | 10.1.0.9 | All-Rights-Reserved |
 | [Simple Backups](https://modrinth.com/mod/simple-backups) | 1.21-4.0.21 | Apache-2.0 |
 | [Sodium](https://modrinth.com/mod/sodium) | mc1.21.1-0.8.13-neoforge | Polyform-Shield-1.0.0 |
