@@ -441,5 +441,10 @@
   "name": "SSRD-2.1.1-beta-1.21.1.jar",
   "url": "https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar",
   "sha512": "0858d3c59ab45c3ae388b0c9be4de38558f0541553d1c0bd7df2686eec4bf7d7f8b77bc20e38dce567c1c3ea25602ca78d0719c500606762adb1a39c6c088450"
+ },
+ {
+  "name": "ColdSweat-2.4.5.jar",
+  "url": "https://cdn.modrinth.com/data/uXhSmPjd/versions/LTu4f6QB/ColdSweat-2.4.5.jar",
+  "sha512": "d47b2a66bb7f3057629c5d1af40601b4ec95ea281dce9e077584785c72f64b6aada63afb346cae10806822b96e48d6c68edbe02765c060b669439f50ab3d60f9"
  }
 ]

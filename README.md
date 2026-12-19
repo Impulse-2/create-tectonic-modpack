@@ -7,7 +7,7 @@
 - **Distant Horizons**: дальняя прорисовка
 - **Separate Sable Render Distance**: машины и корабли Sable видны на дальности Distant Horizons (ползунок Sub-Level Render Distance в настройках видео)
 - **Rechiseled**: резьба по блокам
-- **Serene Seasons** и **Tough As Nails**: смена сезонов, температура и жажда
+- **Serene Seasons**, **Cold Sweat** и **Tough As Nails**: смена сезонов, температура (Cold Sweat) и жажда (Tough As Nails)
 - **Hands-On Delight** и **Hands-On Vanilla**: готовка Farmer's Delight, крафт и плавка руками прямо на блоках, без меню
 - **Шейдеры**: Iris и три шейдерпака под слабый, средний и мощный ПК
 - Оптимизация: Sodium, ImmediatelyFast, Entity Culling, ModernFix, FerriteCore и др.

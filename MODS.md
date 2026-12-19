@@ -1,4 +1,4 @@
-# Список модов клиента (85) и шейдеров (3)
+# Список модов клиента (86) и шейдеров (3)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Все моды скачаны с Modrinth, кроме Let it Walk!: его нет на Modrinth, файл взят с CurseForge и лежит в папке `extra` этого репозитория.
 
@@ -11,6 +11,7 @@ Tectonic и SkinRestorer стоят только на сервере: мир г�
 | [BadOptimizations](https://modrinth.com/mod/badoptimizations) | 3.0.1 | ISC |
 | [Chunky](https://modrinth.com/mod/chunky) | 1.4.23 | GPL-3.0-only |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 15.0.140+neoforge | LGPL-3.0-only |
+| [Cold Sweat](https://modrinth.com/mod/cold-sweat) | 2.4.5 | GPL-3.0-or-later |
 | [Create](https://modrinth.com/mod/create) | 6.0.10+mc1.21.1 | Create-Mod-License |
 | [Create Aeronautics](https://modrinth.com/mod/create-aeronautics) | 1.3.3+mc1.21.1 | Simulated-Project-License |
 | [Create: Ballast](https://modrinth.com/mod/create-ballast) | 0.1.1 | All-Rights-Reserved |
