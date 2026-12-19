@@ -446,5 +446,11 @@
   "name": "ColdSweat-2.4.5.jar",
   "url": "https://cdn.modrinth.com/data/uXhSmPjd/versions/LTu4f6QB/ColdSweat-2.4.5.jar",
   "sha512": "d47b2a66bb7f3057629c5d1af40601b4ec95ea281dce9e077584785c72f64b6aada63afb346cae10806822b96e48d6c68edbe02765c060b669439f50ab3d60f9"
+ },
+ {
+  "name": "client.toml",
+  "url": "https://raw.githubusercontent.com/Impulse-2/create-tectonic-modpack/main/extra/coldsweat/client.toml",
+  "sha512": "35064c366f549a2b0173e814693e667a6f41ac0f643e5ff681b1c0d5bd1b8e65f476bb329dc859edceb94d7e8cac5aaf7d2429b0528b02901ffbd1f96610cf0d",
+  "dir": "config/coldsweat"
  }
 ]

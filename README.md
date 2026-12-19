@@ -29,7 +29,7 @@ NeoForge и моды установятся сами.
 1. **NeoForge 21.1.268.** Скачайте [установщик](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar), запустите, выберите **Install client** и папку `%appdata%\.minecraft`. Перезапустите TLauncher, в списке версий появится `neoforge-21.1.268`.
 2. **Моды**, один из двух способов:
    - **Скрипт:** скачайте репозиторий (Code → Download ZIP), распакуйте, запустите `install-mods.bat`. Скрипт скачает моды с Modrinth (Let it Walk! — из папки `extra` этого репозитория) в `%appdata%\.minecraft\mods`, шейдеры в `shaderpacks` и проверит контрольные суммы. Старые моды он не удаляет, а переносит в папку `mods_backup_...`.
-   - **Архив:** скачайте `Create-Tectonic-1.21.1-client-mods.zip` из [Releases](../../releases) и распакуйте его в `%appdata%\.minecraft`, чтобы `.jar` оказались в папке `mods`, а шейдеры в папке `shaderpacks`.
+   - **Архив:** скачайте `Create-Tectonic-1.21.1-client-mods.zip` из [Releases](../../releases) и распакуйте его в `%appdata%\.minecraft`, чтобы `.jar` оказались в папке `mods`, шейдеры в папке `shaderpacks`, а настройки в папке `config`.
 3. В настройках TLauncher выделите **6–8 ГБ** памяти и запускайте версию `neoforge-21.1.268`.
 
 Если в TLauncher у версии своя папка (например `F:\Minecraft maps\versions\serv`), моды нужно класть в её `mods`, а скрипт запускать с этой папкой: `install-mods.bat -McDir "F:\Minecraft maps\versions\serv"`.
