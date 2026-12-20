@@ -49,7 +49,7 @@ Tectonic и SkinRestorer стоят только на сервере: мир г�
 | [Create Train Doors](https://modrinth.com/mod/create-trainutilities) | 3.1.0 | AGPL-3.0-only |
 | [Dashpanels](https://modrinth.com/mod/dashpanels) | 2.1+neoforge1.21.1 | MIT |
 | [Diegesis](https://modrinth.com/mod/diegesis-api) | 1.0.0-beta.24+1.21.1-neoforge | MIT |
-| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | 3.4.0-1.21.1 | LGPL-3.0-only |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | 3.4.1-1.21.1 | LGPL-3.0-only |
 | [DragonLib](https://modrinth.com/mod/dragonlib) | 3.0.29+1.21.1-neoforge | GPL-3.0-or-later |
 | [EMI](https://modrinth.com/mod/emi) | 1.1.24+1.21.1+neoforge | MIT |
 | [Emotecraft](https://modrinth.com/mod/emotecraft) | 2.4.12+1.21.1-forge | GPL-3.0 |
