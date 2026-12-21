@@ -452,5 +452,20 @@
   "url": "https://raw.githubusercontent.com/Impulse-2/create-tectonic-modpack/main/extra/coldsweat/client.toml",
   "sha512": "35064c366f549a2b0173e814693e667a6f41ac0f643e5ff681b1c0d5bd1b8e65f476bb329dc859edceb94d7e8cac5aaf7d2429b0528b02901ffbd1f96610cf0d",
   "dir": "config/coldsweat"
+ },
+ {
+  "name": "tracks_plus-1.0.6b7.jar",
+  "url": "https://cdn.modrinth.com/data/E8eHF2Yl/versions/qUDRhHla/tracks_plus-1.0.6b7.jar",
+  "sha512": "b250a25a78de9fceeafd8d26c85d1b91948db903ea39e58df6afb6224e60268f59d42a40a3485cfaa705c2f501d0f73b6eaa25905457a0643a4873b12824db20"
+ },
+ {
+  "name": "create_aeronautics_transmission_linkage-0.2.9.jar",
+  "url": "https://cdn.modrinth.com/data/Y1dq5ioE/versions/WoUjC6d4/create_aeronautics_transmission_linkage-0.2.9.jar",
+  "sha512": "da593d7462f100abe6b5ce2ddb661228433890dda1c66d87cbf0eff4f97637c102cd9f12be1d9e40e967e17b35a28d10a41fdfea571c2dc64be8d28eb2d5ace5"
+ },
+ {
+  "name": "carwinch-1.1.1.jar",
+  "url": "https://cdn.modrinth.com/data/aftdeuqk/versions/HPrwGQUm/carwinch-1.1.1.jar",
+  "sha512": "bcfb343eea402f63b0566b6ca8fdc92e5d6fc77ad28a13de445e87da8b9f670bda990e6ab693a2320a61d908acdb5efed861f2f03058882e2aa49f47755d4b38"
  }
 ]

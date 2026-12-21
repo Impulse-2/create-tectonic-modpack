@@ -1,4 +1,4 @@
-# Список модов клиента (86) и шейдеров (3)
+# Список модов клиента (89) и шейдеров (3)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Все моды скачаны с Modrinth, кроме Let it Walk!: его нет на Modrinth, файл взят с CurseForge и лежит в папке `extra` этого репозитория.
 
@@ -14,8 +14,11 @@ Tectonic и SkinRestorer стоят только на сервере: мир г�
 | [Cold Sweat](https://modrinth.com/mod/cold-sweat) | 2.4.5 | GPL-3.0-or-later |
 | [Create](https://modrinth.com/mod/create) | 6.0.10+mc1.21.1 | Create-Mod-License |
 | [Create Aeronautics](https://modrinth.com/mod/create-aeronautics) | 1.3.3+mc1.21.1 | Simulated-Project-License |
+| [Create Aeronautics: Transmission & Linkage](https://modrinth.com/mod/create-aeronautics-transmission-linkage) | 0.2.9 | CC-BY-NC-4.0 |
 | [Create: Ballast](https://modrinth.com/mod/create-ballast) | 0.1.1 | All-Rights-Reserved |
 | [Create: Bells & Whistles](https://modrinth.com/mod/bellsandwhistles) | v0.4.7-1.21.1 | GPL-3.0-or-later |
+| [Create: Tow & Haul](https://modrinth.com/mod/create-tow-haul) | 1.1.1 | All-Rights-Reserved |
+| [Create: Tracks+](https://modrinth.com/mod/create-tracks-plus) | 1.0.6b7 | MIT |
 | [CreateBetterFps](https://modrinth.com/mod/createbetterfps) | 1.1.5 | MIT |
 | [Create Big Cannons](https://modrinth.com/mod/create-big-cannons) | 5.11.7 | Create-Big-Cannons-License |
 | [Create: Central Kitchen](https://modrinth.com/mod/create-central-kitchen) | 2.6.2b | LGPL-3.0-or-later |

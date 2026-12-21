@@ -2,7 +2,7 @@
 
 Сборка для Minecraft **1.21.1** на **NeoForge 21.1.268**.
 
-- **Create** и около 30 дополнений: электричество, поезда, нефть (TFMG), летающие корабли (Aeronautics), пушки (Big Cannons), декор
+- **Create** и около 30 дополнений: электричество, поезда, нефть (TFMG), летающие корабли и машины (Aeronautics, гусеницы Tracks+, буксировка Tow & Haul), пушки (Big Cannons), декор
 - **Tectonic** (только на сервере): новый рельеф, высота мира до 400 блоков
 - **Distant Horizons**: дальняя прорисовка
 - **Separate Sable Render Distance**: машины и корабли Sable видны на дальности Distant Horizons (ползунок Sub-Level Render Distance в настройках видео)
